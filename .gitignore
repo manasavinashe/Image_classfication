@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tif
+*.tiff
+uploaded_*.tif
+classified_*.tif
+.env
+.DS_Store

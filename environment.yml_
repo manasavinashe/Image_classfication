@@ -1,0 +1,13 @@
+name: landsat-classifier
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pillow
+  - matplotlib
+  - streamlit=1.29.0
+  - pip
+  - pip:
+      - streamlit-drawable-canvas==0.9.3
